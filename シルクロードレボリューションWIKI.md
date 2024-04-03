@@ -1,3 +1,7 @@
+## カードで交換できるアイテム
+
+![cardKoukan](https://github.com/rising4718/silk/assets/118183092/b1ad2ec3-0ac3-4a5b-906b-0dff645efe72)
+
 ## 神殿
 ![shindenMap](https://github.com/rising4718/silk/assets/118183092/96637003-4dad-4b2e-a739-5351f787eb67)
 
